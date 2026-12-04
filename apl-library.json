@@ -1,0 +1,20 @@
+{
+  "name": "elementpath",
+  "package": "elementpath",
+  "version": "1.0.0",
+  "title": "مكتبة elementpath — مكتبة elementpath للغة APL للغة APL",
+  "description": "مكتبة elementpath للغة APL. كلمات عربية للغة APL تلف حزمة elementpath.",
+  "entry": "elementpath_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "elementpath"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "elementpath"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-elementpath"
+}
