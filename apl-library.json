@@ -3,7 +3,7 @@
  "package": "elementpath",
  "version": "1.0.0",
  "title": "مكتبة elementpath للغة APL",
- "description": "مكتبة elementpath للغة APL. كلمات عربية للغة APL تلف حزمة elementpath.",
+ "description": "تنفيذ استعلامات XPath على XML بأسماء عربية: قراءة المستندات وخرائط الأسماء.",
  "entry": "elementpath_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
