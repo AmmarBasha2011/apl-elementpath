@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة elementpath للغة APL
 
 مكتبة elementpath للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `elementpath`.
